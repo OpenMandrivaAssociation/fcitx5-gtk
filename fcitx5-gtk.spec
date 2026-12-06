@@ -1,6 +1,6 @@
 Summary:    Fcitx5 gtk im module and glib dbus client library
 Name:       fcitx5-gtk
-Version:    5.1.7
+Version:    5.1.8
 Release:    1
 Source0:    https://github.com/fcitx/fcitx5-gtk/archive/refs/tags/%{version}.tar.gz
 URL:        https://github.com/fcitx/fcitx5-gtk
